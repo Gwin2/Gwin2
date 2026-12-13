@@ -15,12 +15,6 @@
   <a href="https:/ya.ru" target="_blank">
     <img src="https://img.shields.io/badge/Who%20am%20I%3F-7B3BB4?style=for-the-badge&logo=about-dot-me&logoColor=white" alt="Who am I?"/>
   </a>
-  <a href="https://antidrain.me" target="_blank">
-    <img src="https://img.shields.io/badge/ANTIDRAIN-219653?style=for-the-badge&logo=lock&logoColor=white" alt="ANTIDRAIN"/>
-  </a>
-  <a href="https://pypi.org/" target="_blank">
-    <img src="https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI"/>
-  </a>
   <a href="https://github.com/Gwin2" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
